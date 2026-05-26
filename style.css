@@ -1,0 +1,9 @@
+.calculator {
+  width: 320px;
+  border-radius: 15px;
+}
+
+#display {
+  height: 60px;
+  font-size: 24px;
+}
